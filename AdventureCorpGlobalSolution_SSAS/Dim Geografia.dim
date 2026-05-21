@@ -1,0 +1,235 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="e0ae4c96-04f6-4df9-9228-4ecda82fa875" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Geografia</ID>
+  <Name>Dim Geografia</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1822" scrolltop="-2728" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="7514" y="10456" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimGeografia" left="20" top="-699" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3831" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000f70e000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimGeografia" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-1822</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-2728</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>-699</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="fbfcde25-0305-40ea-a0c6-3597ea66793e">
+    <DataSourceViewID>DwAdventureCorp_DSV</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="0a9230ec-d282-483f-9ae8-4a780093c134">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="49c95fc7-088e-47f5-9393-e352711be442">
+      <ID>Geografia Key</ID>
+      <Name>Geografia Key</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="5f617398-d68b-4f10-b585-a6a8b01e45d4">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="b8d58f63-019f-4a54-b94a-432387cd8f89">
+            <TableID>dbo_DimGeografia</TableID>
+            <ColumnID>GeografiaKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="fbb620f1-6b65-413a-a0ac-84353b52838b">
+          <AttributeID>Grupo Ventas</AttributeID>
+          <Name>Grupo Ventas</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="5edcd07d-c478-4318-8165-ae568430c4d2">
+          <AttributeID>Nombre Pais</AttributeID>
+          <Name>Nombre Pais</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="56ac8446-0f59-4b49-943b-c8dc31cad1ff">
+          <AttributeID>Region Ventas</AttributeID>
+          <Name>Region Ventas</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="4672f2e6-ffc0-4ce8-931d-59591d0d2f6c">
+          <AttributeID>Nombre Estado</AttributeID>
+          <Name>Nombre Estado</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="f408cb32-33ea-43ec-af82-4ee5c6f13e50">
+          <AttributeID>Ciudad</AttributeID>
+          <Name>Ciudad</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="5ac0f402-a364-4e7c-8170-98cc949cc0e0">
+      <ID>Grupo Ventas</ID>
+      <Name>Grupo Ventas</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="fe240ebd-9c31-4238-803f-9f7f02075dd5">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="4d4da095-f9ef-4cea-a9d4-a87c4a24cf39">
+            <TableID>dbo_DimGeografia</TableID>
+            <ColumnID>GrupoVentas</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="55ca45dc-f4e7-4559-8495-36d765946875">
+      <ID>Nombre Pais</ID>
+      <Name>Nombre Pais</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="72e29f9e-affa-4645-a304-c1c62bf4e4bd">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="ae3883cf-92e5-410f-be9f-8d71163f381e">
+            <TableID>dbo_DimGeografia</TableID>
+            <ColumnID>NombrePais</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="cf8a98a5-347b-43f4-989c-233fdd779c79">
+      <ID>Region Ventas</ID>
+      <Name>Region Ventas</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="51fd404e-5fbc-4108-942a-7e1e983b46c9">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="6f1cf852-f71d-465b-b44f-11c32dc1c5b8">
+            <TableID>dbo_DimGeografia</TableID>
+            <ColumnID>RegionVentas</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="9ab9290f-06ec-4467-8a5e-91e3a8c79046">
+      <ID>Nombre Estado</ID>
+      <Name>Nombre Estado</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="84ce0d78-c4ae-40d2-96fe-9702e9bb1392">
+          <DataType>WChar</DataType>
+          <DataSize>50</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="c0ae7f42-8d8d-4279-95d9-ff1f579a3f53">
+            <TableID>dbo_DimGeografia</TableID>
+            <ColumnID>NombreEstado</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="381e76a1-02f7-4e5d-ac8c-755e03d77b40">
+      <ID>Ciudad</ID>
+      <Name>Ciudad</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="bdb0dcc5-8cf5-42c1-af8a-49498725210a">
+          <DataType>WChar</DataType>
+          <DataSize>30</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="6f30562f-cf18-456a-b840-2182a06af318">
+            <TableID>dbo_DimGeografia</TableID>
+            <ColumnID>Ciudad</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <Hierarchies>
+    <Hierarchy dwd:design-time-name="d549e44d-d3ad-4003-8938-ee83a6fa2c0e">
+      <ID>Hierarchy</ID>
+      <Name>Geografia</Name>
+      <Levels>
+        <Level dwd:design-time-name="dce6f426-180e-4b4f-ad20-3ee6bbaf346b">
+          <ID>Grupo Ventas</ID>
+          <Name>Grupo Ventas</Name>
+          <SourceAttributeID>Grupo Ventas</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="cd9945e3-fd12-4188-919f-5923c77b12d3">
+          <ID>Nombre Pais</ID>
+          <Name>Nombre Pais</Name>
+          <SourceAttributeID>Nombre Pais</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="8575ba63-95d3-43f3-86c2-5a4ac22f1b06">
+          <ID>Region Ventas</ID>
+          <Name>Region Ventas</Name>
+          <SourceAttributeID>Region Ventas</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="1e0cfab4-0b48-4270-bdb4-f6d903a511c1">
+          <ID>Nombre Estado</ID>
+          <Name>Nombre Estado</Name>
+          <SourceAttributeID>Nombre Estado</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="51e02bc1-5dfd-4b69-851a-91da23d4dbb5">
+          <ID>Ciudad</ID>
+          <Name>Ciudad</Name>
+          <SourceAttributeID>Ciudad</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+  </Hierarchies>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

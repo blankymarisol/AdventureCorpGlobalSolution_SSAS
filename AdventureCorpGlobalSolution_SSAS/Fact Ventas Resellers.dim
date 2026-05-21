@@ -1,0 +1,202 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="067809fc-76a8-4525-aa6a-ce3a5720b932" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Fact Ventas Resellers</ID>
+  <Name>Fact Ventas Resellers</Name>
+  <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T00:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="0b518cde-be7d-42d8-969d-0d2e95007d71">
+    <DataSourceViewID>DwAdventureCorp_DSV</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="743636c3-db12-46b8-a72b-9475c2c1c580">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="abd08975-f1c0-4a01-bb2d-464fe6813a21">
+      <ID>Venta Reseller Key</ID>
+      <Name>Venta Reseller Key</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="37f52c90-d024-41e5-af5c-37951ad44895">
+          <DataType>BigInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="b2df9cdf-6641-43f3-a36b-9e7b714f4216">
+            <TableID>dbo_FactVentasResellers</TableID>
+            <ColumnID>VentaResellerKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="08536591-3413-4436-913a-f864173a6042">
+          <AttributeID>Geografia Key</AttributeID>
+          <Name>Geografia Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e6c32a54-e2c1-4cde-b363-043912dc3a7c">
+          <AttributeID>Promocion Key</AttributeID>
+          <Name>Promocion Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="306998d8-7d53-438b-9044-d4dc20aebc3f">
+          <AttributeID>Moneda Key</AttributeID>
+          <Name>Moneda Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="103c3004-2044-4163-91c7-b39bdacd7891">
+          <AttributeID>Reseller Key</AttributeID>
+          <Name>Reseller Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="fa270b48-4afd-4870-b345-6e483c25389e">
+          <AttributeID>Tiempo Key</AttributeID>
+          <Name>Tiempo Key</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="a41321f3-202a-4812-be19-fdae0181c97e">
+          <AttributeID>Producto Key</AttributeID>
+          <Name>Producto Key</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="81284a6f-ce36-4f8b-a492-687f45f6d288">
+      <ID>Geografia Key</ID>
+      <Name>Geografia Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="080d038a-b1c1-4873-a54a-ca8f4fe70415">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a6f235b3-6c8e-4934-be54-286652bad072">
+            <TableID>dbo_FactVentasResellers</TableID>
+            <ColumnID>GeografiaKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="507e6ca1-0920-44a2-a116-e226f7605b74">
+      <ID>Promocion Key</ID>
+      <Name>Promocion Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="2fc3f23a-1b0b-4077-b88b-89aed43250b0">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="cfc64461-0d9f-4fe4-a11c-13b523b8c4e2">
+            <TableID>dbo_FactVentasResellers</TableID>
+            <ColumnID>PromocionKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="c2a1a0d3-fb52-4403-8b70-4344af73c3a4">
+      <ID>Moneda Key</ID>
+      <Name>Moneda Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="5760e16e-779b-48cc-9e4b-e092d28c7bae">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="9ff754b6-ffe6-45ed-a90a-b8ae7cb81dfc">
+            <TableID>dbo_FactVentasResellers</TableID>
+            <ColumnID>MonedaKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="37e5ca7b-3512-4aa3-9bdd-3b771df64647">
+      <ID>Reseller Key</ID>
+      <Name>Reseller Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="63f355e0-8729-470f-b935-5ba1d05da89a">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="3f6cfb01-d0e7-4c04-8110-f0e3215723bb">
+            <TableID>dbo_FactVentasResellers</TableID>
+            <ColumnID>ResellerKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="9e14f532-a011-4fdf-9d52-cdb4d006d9f3">
+      <ID>Tiempo Key</ID>
+      <Name>Tiempo Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="9aa53e71-645d-4a58-b443-f3637eb314a4">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="e3827935-00d9-4982-95f8-2b6702810e8a">
+            <TableID>dbo_FactVentasResellers</TableID>
+            <ColumnID>TiempoKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="f280eeb8-647c-4684-84c7-33b58a3a90d4">
+      <ID>Producto Key</ID>
+      <Name>Producto Key</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="b6c6f44c-0120-4155-b166-4308824766ce">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="ae6763f1-139e-4213-bad4-7ea4cc39c4d0">
+            <TableID>dbo_FactVentasResellers</TableID>
+            <ColumnID>ProductoKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <OrderBy>Key</OrderBy>
+      <AttributeHierarchyVisible>false</AttributeHierarchyVisible>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

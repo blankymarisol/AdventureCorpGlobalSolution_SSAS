@@ -1,0 +1,354 @@
+﻿<Dimension xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="0a089489-b160-4709-97ac-3ff7fec52ec6" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>Dim Cliente</ID>
+  <Name>Dim Cliente</Name>
+  <CreatedTimestamp>0001-01-01T08:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T08:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="2" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-1748" scrolltop="-2658" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="100" x="7514" y="11430" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="0" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimCliente" left="-191" top="-297" logicalid="1" controlid="1" masterid="0" hint1="0" hint2="0" width="3979" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00008b0f000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimCliente" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-1748</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>-2658</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>-191</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>-297</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>100</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T08:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Source xsi:type="DataSourceViewBinding" dwd:design-time-name="baf16748-d9bf-4e73-82e1-81e34960f7f5">
+    <DataSourceViewID>DwAdventureCorp_DSV</DataSourceViewID>
+  </Source>
+  <ErrorConfiguration dwd:design-time-name="f82d98d3-edbd-49c1-81e8-2bab6f1290ab">
+    <KeyNotFound>ReportAndStop</KeyNotFound>
+    <KeyDuplicate>ReportAndStop</KeyDuplicate>
+    <NullKeyNotAllowed>ReportAndStop</NullKeyNotAllowed>
+  </ErrorConfiguration>
+  <CurrentStorageMode>Molap</CurrentStorageMode>
+  <Attributes>
+    <Attribute dwd:design-time-name="ebe7e929-0486-4701-9ab4-38518d442e2c">
+      <ID>Cliente Key</ID>
+      <Name>Cliente Key</Name>
+      <Usage>Key</Usage>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="476ad2d2-32fe-4144-b193-fa1159293124">
+          <DataType>Integer</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="4d91baaf-f8c6-4e89-b2b4-8616c7412f7c">
+            <TableID>dbo_DimCliente</TableID>
+            <ColumnID>ClienteKey</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <AttributeRelationships>
+        <AttributeRelationship dwd:design-time-name="10ed6f57-6888-4b07-998b-16a47a42cbc6">
+          <AttributeID>Genero</AttributeID>
+          <Name>Genero</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="3222e2b2-43f4-4965-963d-f773d47fd0f4">
+          <AttributeID>Estado Civil</AttributeID>
+          <Name>Estado Civil</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="c0bef3ab-32b2-4fc9-abd9-4bac365fc890">
+          <AttributeID>Nivel Educativo</AttributeID>
+          <Name>Nivel Educativo</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="fd9f2008-032e-4078-966a-d1b6c82cc279">
+          <AttributeID>Ocupacion</AttributeID>
+          <Name>Ocupacion</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e5755e06-462e-4129-a020-21cd93aa40cd">
+          <AttributeID>Nombre Completo</AttributeID>
+          <Name>Nombre Completo</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e8a55339-c667-4d89-8dc1-51f9b84f6f8c">
+          <AttributeID>Vehiculos Propios</AttributeID>
+          <Name>Vehiculos Propios</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="cc78e6a5-03ee-4c23-9a0f-86d5616e11de">
+          <AttributeID>Propietario Vivienda</AttributeID>
+          <Name>Propietario Vivienda</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="5cb0403b-6f1a-4e98-b02b-2cfaa1980e5c">
+          <AttributeID>Ingreso Anual</AttributeID>
+          <Name>Ingreso Anual</Name>
+        </AttributeRelationship>
+        <AttributeRelationship dwd:design-time-name="e4a2f6b0-edcc-4c20-a148-f2fd717d62b0">
+          <AttributeID>Fecha Primera Compra</AttributeID>
+          <Name>Fecha Primera Compra</Name>
+        </AttributeRelationship>
+      </AttributeRelationships>
+      <OrderBy>Key</OrderBy>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="fab5516c-2c2b-47ea-b1cf-5615fe175a54">
+      <ID>Genero</ID>
+      <Name>Genero</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="1b82b5bd-7d2b-460b-9379-3984c10e8fac">
+          <DataType>WChar</DataType>
+          <DataSize>1</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="908fbb43-251a-464f-ac49-47076a7ca961">
+            <TableID>dbo_DimCliente</TableID>
+            <ColumnID>Genero</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="bd6d8ec2-0b44-4403-8a4f-c7b2959a784c">
+      <ID>Estado Civil</ID>
+      <Name>Estado Civil</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="205d4320-e71f-4d48-b407-a81ab198667d">
+          <DataType>WChar</DataType>
+          <DataSize>1</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="6090300a-8346-4973-a8b9-89a6e02d8b1d">
+            <TableID>dbo_DimCliente</TableID>
+            <ColumnID>EstadoCivil</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="e24ea82c-eaee-442d-88bb-7509cacc1afd">
+      <ID>Nivel Educativo</ID>
+      <Name>Nivel Educativo</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="14d53449-4ad9-42c4-a07f-0ebff7bcc96f">
+          <DataType>WChar</DataType>
+          <DataSize>40</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="5b8d1579-e51e-4923-aa5d-7a61c03f51fd">
+            <TableID>dbo_DimCliente</TableID>
+            <ColumnID>NivelEducativo</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="6307f4f3-06d8-467b-b398-27a3794c7567">
+      <ID>Ocupacion</ID>
+      <Name>Ocupacion</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="3593c654-5575-4750-bf8d-d9493bd1a64d">
+          <DataType>WChar</DataType>
+          <DataSize>100</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="6c3ba306-6d2c-4f30-afe7-a26766c78a05">
+            <TableID>dbo_DimCliente</TableID>
+            <ColumnID>Ocupacion</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="9cabd63f-43f8-4675-b87c-3e65df614f48">
+      <ID>Nombre Completo</ID>
+      <Name>Nombre Completo</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="21c45fa3-6f99-4b42-abc1-51e5e10c50f3">
+          <DataType>WChar</DataType>
+          <DataSize>300</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="54ef7986-56d9-4ba8-9663-a4351defd4a2">
+            <TableID>dbo_DimCliente</TableID>
+            <ColumnID>NombreCompleto</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="d1c44bc4-188b-46da-a1ae-8773d42a4c81">
+      <ID>Vehiculos Propios</ID>
+      <Name>Vehiculos Propios</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="a7a74118-b823-42c5-98d0-65daee40a132">
+          <DataType>UnsignedTinyInt</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="ffc457f7-dc33-42c1-849c-0a7311bf4be6">
+            <TableID>dbo_DimCliente</TableID>
+            <ColumnID>VehiculosPropios</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="975018a3-4c0d-4b46-8589-6ad21146b7e4">
+      <ID>Propietario Vivienda</ID>
+      <Name>Propietario Vivienda</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="a525aac0-cd5d-4900-8269-8c18d0256d52">
+          <DataType>WChar</DataType>
+          <DataSize>1</DataSize>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="cc735f5f-af98-4f19-95c7-fbe2c40283b6">
+            <TableID>dbo_DimCliente</TableID>
+            <ColumnID>PropietarioVivienda</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="80c22327-7f01-48a9-add2-6efe96b2da38">
+      <ID>Ingreso Anual</ID>
+      <Name>Ingreso Anual</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="6294559c-1be3-47c6-9420-ea61e9b4704a">
+          <DataType>Double</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="24adfedd-ff7f-470c-b241-b38302ffcbb3">
+            <TableID>dbo_DimCliente</TableID>
+            <ColumnID>IngresoAnual</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+    <Attribute dwd:design-time-name="02adebfa-342f-4154-a707-82c0045a9075">
+      <ID>Fecha Primera Compra</ID>
+      <Name>Fecha Primera Compra</Name>
+      <KeyColumns>
+        <KeyColumn dwd:design-time-name="3f4340aa-a7fc-4926-b887-296edc1fca36">
+          <DataType>Date</DataType>
+          <Source xsi:type="ColumnBinding" dwd:design-time-name="a9fb6440-d00e-4793-a844-8d610cf55de5">
+            <TableID>dbo_DimCliente</TableID>
+            <ColumnID>FechaPrimeraCompra</ColumnID>
+          </Source>
+        </KeyColumn>
+      </KeyColumns>
+      <ddl200:ProcessingState>Unprocessed</ddl200:ProcessingState>
+      <ddl300:AttributeHierarchyProcessingState>Unprocessed</ddl300:AttributeHierarchyProcessingState>
+    </Attribute>
+  </Attributes>
+  <Hierarchies>
+    <Hierarchy dwd:design-time-name="c17172b9-dece-4132-b9e6-b458717aeac7">
+      <ID>Hierarchy</ID>
+      <Name>PerfilDemografico</Name>
+      <Levels>
+        <Level dwd:design-time-name="9046b721-5b34-4d65-b099-849bce065b57">
+          <ID>Genero</ID>
+          <Name>Genero</Name>
+          <SourceAttributeID>Genero</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="8a674170-598f-4e16-92a5-5874915a92d1">
+          <ID>Estado Civil</ID>
+          <Name>Estado Civil</Name>
+          <SourceAttributeID>Estado Civil</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="11e6a266-43be-44ad-8394-d78c9a4901d8">
+          <ID>Nivel Educativo</ID>
+          <Name>Nivel Educativo</Name>
+          <SourceAttributeID>Nivel Educativo</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="a4254369-ad17-43e8-a4f6-9e0f2e04718a">
+          <ID>Ocupacion</ID>
+          <Name>Ocupacion</Name>
+          <SourceAttributeID>Ocupacion</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="298a9354-2dc5-44b4-96a5-d2c72d060c54">
+          <ID>Nombre Completo</ID>
+          <Name>Nombre Completo</Name>
+          <SourceAttributeID>Nombre Completo</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+    <Hierarchy dwd:design-time-name="de248164-b7e3-410f-af0d-38745319b7ad">
+      <ID>Hierarchy 1</ID>
+      <Name>PerfilEconomica</Name>
+      <Levels>
+        <Level dwd:design-time-name="95676c7a-2228-47c7-a15b-90a2c4ff7b72">
+          <ID>Vehiculos Propios</ID>
+          <Name>Vehiculos Propios</Name>
+          <SourceAttributeID>Vehiculos Propios</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="91272217-97f9-4661-826c-cb1345f7c3d3">
+          <ID>Propietario Vivienda</ID>
+          <Name>Propietario Vivienda</Name>
+          <SourceAttributeID>Propietario Vivienda</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="321c0996-d08c-4de7-a247-859376136557">
+          <ID>Ingreso Anual</ID>
+          <Name>Ingreso Anual</Name>
+          <SourceAttributeID>Ingreso Anual</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="76723a22-46d0-4bd6-bb32-10eae4684b13">
+          <ID>Nombre Completo</ID>
+          <Name>Nombre Completo</Name>
+          <SourceAttributeID>Nombre Completo</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+    <Hierarchy dwd:design-time-name="6a36f9df-6a67-4263-8448-85e50602a35f">
+      <ID>Hierarchy 2</ID>
+      <Name>CohortePrimeraCompra</Name>
+      <Levels>
+        <Level dwd:design-time-name="5299b9a4-2d6d-4fb1-ade7-70cebb5414cd">
+          <ID>Fecha Primera Compra</ID>
+          <Name>Fecha Primera Compra</Name>
+          <SourceAttributeID>Fecha Primera Compra</SourceAttributeID>
+        </Level>
+        <Level dwd:design-time-name="376faff4-4d7a-4f45-b61d-ae39eb2a4bae">
+          <ID>Nombre Completo</ID>
+          <Name>Nombre Completo</Name>
+          <SourceAttributeID>Nombre Completo</SourceAttributeID>
+        </Level>
+      </Levels>
+    </Hierarchy>
+  </Hierarchies>
+  <ddl300:ProcessingState>Unprocessed</ddl300:ProcessingState>
+</Dimension>

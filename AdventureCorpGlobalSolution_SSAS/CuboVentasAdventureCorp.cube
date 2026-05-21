@@ -1,0 +1,1275 @@
+﻿<Cube xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ddl2="http://schemas.microsoft.com/analysisservices/2003/engine/2" xmlns:ddl2_2="http://schemas.microsoft.com/analysisservices/2003/engine/2/2" xmlns:ddl100_100="http://schemas.microsoft.com/analysisservices/2008/engine/100/100" xmlns:ddl200="http://schemas.microsoft.com/analysisservices/2010/engine/200" xmlns:ddl200_200="http://schemas.microsoft.com/analysisservices/2010/engine/200/200" xmlns:ddl300="http://schemas.microsoft.com/analysisservices/2011/engine/300" xmlns:ddl300_300="http://schemas.microsoft.com/analysisservices/2011/engine/300/300" xmlns:ddl400="http://schemas.microsoft.com/analysisservices/2012/engine/400" xmlns:ddl400_400="http://schemas.microsoft.com/analysisservices/2012/engine/400/400" xmlns:ddl500="http://schemas.microsoft.com/analysisservices/2013/engine/500" xmlns:ddl500_500="http://schemas.microsoft.com/analysisservices/2013/engine/500/500" xmlns:dwd="http://schemas.microsoft.com/DataWarehouse/Designer/1.0" dwd:design-time-name="3dfb00de-78ea-490d-8a5a-f643c62a0b83" xmlns="http://schemas.microsoft.com/analysisservices/2003/engine">
+  <ID>CuboVentasAdventureCorp</ID>
+  <Name>CuboVentasAdventureCorp</Name>
+  <CreatedTimestamp>0001-01-01T08:00:00Z</CreatedTimestamp>
+  <LastSchemaUpdate>0001-01-01T08:00:00Z</LastSchemaUpdate>
+  <Annotations>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramLayout</Name>
+      <Value>
+        <dds xmlns="">
+          <diagram fontclsid="{0BE35203-8F91-11CE-9DE3-00AA004BB851}" mouseiconclsid="{0BE35204-8F91-11CE-9DE3-00AA004BB851}" defaultlayout="MSDDS.Rectilinear" defaultlineroute="MSDDS.Rectilinear" version="7" nextobject="44" scale="100" pagebreakanchorx="0" pagebreakanchory="0" pagebreaksizex="0" pagebreaksizey="0" scrollleft="-3391" scrolltop="11770" gridx="150" gridy="150" marginx="5000" marginy="5000" zoom="75" x="21124" y="11430" backcolor="2039583" defaultpersistence="2" PrintPageNumbersMode="3" PrintMarginTop="0" PrintMarginBottom="635" PrintMarginLeft="0" PrintMarginRight="0" marqueeselectionmode="0" mousepointer="0" snaptogrid="0" autotypeannotation="1" showscrollbars="1" viewpagebreaks="0" donotforceconnectorsbehindshapes="1" backpictureclsid="{00000000-0000-0000-0000-000000000000}">
+            <font>
+              <ddsxmlobjectstreamwrapper binary="010000009001b0300100065461686f6d61" />
+            </font>
+            <mouseicon>
+              <ddsxmlobjectstreamwrapper binary="6c74000000000000" />
+            </mouseicon>
+          </diagram>
+          <layoutmanager>
+            <ddsxmlobj />
+          </layoutmanager>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimMoneda" left="6971" top="14800" logicalid="22" controlid="1" masterid="0" hint1="0" hint2="0" width="3662" height="3387" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00004e0e00003b0d0000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimMoneda" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimCliente" left="16403" top="27986" logicalid="23" controlid="2" masterid="0" hint1="0" hint2="0" width="3979" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00008b0f000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimCliente" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimPromocion" left="6675" top="20587" logicalid="24" controlid="3" masterid="0" hint1="0" hint2="0" width="3958" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000760f000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimPromocion" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimTiempo" left="10204" top="7400" logicalid="25" controlid="4" masterid="0" hint1="0" hint2="0" width="4247" height="6073" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e000097100000b9170000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimTiempo" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimGeografia" left="16287" top="0" logicalid="26" controlid="5" masterid="0" hint1="0" hint2="0" width="3831" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000f70e000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimGeografia" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimReseller" left="232" top="21393" logicalid="27" controlid="6" masterid="0" hint1="0" hint2="0" width="3831" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000f70e000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimReseller" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="FactVentasResellers" left="20" top="13993" logicalid="28" controlid="7" masterid="0" hint1="0" hint2="0" width="4255" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00009f10000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_FactVentasResellers" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="DimProducto" left="9939" top="27986" logicalid="29" controlid="8" masterid="0" hint1="0" hint2="0" width="4064" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e0000e00f000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_DimProducto" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="DdsShapes.DdsObjectManagedBridge" tooltip="FactVentasInternet" left="13033" top="17693" logicalid="30" controlid="9" masterid="0" hint1="0" hint2="0" width="4255" height="5000" noresize="0" nomove="0" nodefaultattachpoints="0" autodrag="1" usedefaultiddshape="1" selectable="1" showselectionhandles="1" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobjectstreaminitwrapper binary="000e00009f10000088130000" />
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dbo_FactVentasInternet" vartype="8" />
+              </ddsxmlobj>
+            </layoutobject>
+            <shape groupshapeid="0" groupnode="0" />
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="10333" top="16094" logicalid="31" controlid="10" masterid="0" hint1="0" hint2="0" width="3000" height="3299" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FVI_Moneda]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="9" sourceattachpoint="19" destattachpoint="18" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="10633" y="16493" />
+              <point x="11833" y="16493" />
+              <point x="11833" y="19093" />
+              <point x="13033" y="19093" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3975" top="16094" logicalid="32" controlid="11" masterid="0" hint1="0" hint2="0" width="3296" height="799" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FVR_Moneda]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="1" destid="7" sourceattachpoint="18" destattachpoint="23" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="6971" y="16493" />
+              <point x="4275" y="16493" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="15410" top="22393" logicalid="33" controlid="12" masterid="0" hint1="0" hint2="0" width="3382" height="6093" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FVI_Cliente]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="2" destid="9" sourceattachpoint="6" destattachpoint="9" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="18392" y="27986" />
+              <point x="18392" y="25340" />
+              <point x="15710" y="25340" />
+              <point x="15710" y="22693" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="10333" top="20443" logicalid="34" controlid="13" masterid="0" hint1="0" hint2="0" width="3000" height="3044" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FVI_Promocion]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="9" sourceattachpoint="23" destattachpoint="24" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="10633" y="23087" />
+              <point x="11833" y="23087" />
+              <point x="11833" y="20743" />
+              <point x="13033" y="20743" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3975" top="16743" logicalid="35" controlid="14" masterid="0" hint1="0" hint2="0" width="3000" height="6744" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FVR_Promocion]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="3" destid="7" sourceattachpoint="22" destattachpoint="25" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="6675" y="23087" />
+              <point x="5475" y="23087" />
+              <point x="5475" y="17043" />
+              <point x="4275" y="17043" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="11378" top="12974" logicalid="36" controlid="15" masterid="0" hint1="0" hint2="0" width="2982" height="5019" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FVI_Tiempo]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="9" sourceattachpoint="5" destattachpoint="2" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="11777" y="13473" />
+              <point x="11777" y="15046" />
+              <point x="14060" y="15046" />
+              <point x="14060" y="17693" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3975" top="9487" logicalid="37" controlid="16" masterid="0" hint1="0" hint2="0" width="6529" height="6206" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FVR_Tiempo]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="4" destid="7" sourceattachpoint="22" destattachpoint="19" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="10204" y="9886" />
+              <point x="7240" y="9886" />
+              <point x="7240" y="15393" />
+              <point x="4275" y="15393" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="15410" top="4501" logicalid="38" controlid="17" masterid="0" hint1="0" hint2="0" width="3192" height="13492" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FVI_Geografia]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="9" sourceattachpoint="7" destattachpoint="8" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="18202" y="5000" />
+              <point x="18202" y="11346" />
+              <point x="15710" y="11346" />
+              <point x="15710" y="17693" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3975" top="2101" logicalid="39" controlid="18" masterid="0" hint1="0" hint2="0" width="12612" height="14142" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FVR_Geografia]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="5" destid="7" sourceattachpoint="22" destattachpoint="21" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="16287" y="2500" />
+              <point x="10281" y="2500" />
+              <point x="10281" y="15943" />
+              <point x="4275" y="15943" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="1748" top="18693" logicalid="40" controlid="19" masterid="0" hint1="0" hint2="0" width="799" height="3200" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FVR_Reseller]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="6" destid="7" sourceattachpoint="6" destattachpoint="7" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="2147" y="21393" />
+              <point x="2147" y="18993" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="3975" top="17293" logicalid="41" controlid="20" masterid="0" hint1="0" hint2="0" width="6264" height="13593" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FVR_Producto]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="8" destid="7" sourceattachpoint="22" destattachpoint="27" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="9939" y="30486" />
+              <point x="7107" y="30486" />
+              <point x="7107" y="17593" />
+              <point x="4275" y="17593" />
+            </connector>
+          </ddscontrol>
+          <ddscontrol controlprogid="MSDDS.Polyline.080.1" left="11572" top="22393" logicalid="42" controlid="21" masterid="0" hint1="0" hint2="0" width="2788" height="6093" noresize="0" nomove="0" nodefaultattachpoints="1" autodrag="0" usedefaultiddshape="0" selectable="1" showselectionhandles="0" allownudging="1" isannotation="0" dontautolayout="0" groupcollapsed="0" tabstop="1" visible="1" snaptogrid="0">
+            <control>
+              <ddsxmlobj>
+                <polyline endtypedst="6" endtypesrc="3" usercolor="16448250" linestyle="0" linerender="1" customendtypedstid="0" customendtypesrcid="0" adornsvisible="1" />
+              </ddsxmlobj>
+            </control>
+            <layoutobject>
+              <ddsxmlobj>
+                <property name="LogicalObject" value="dataSet.Relations[FK_FVI_Producto]" vartype="8" />
+                <property name="Virtual" value="0" vartype="11" />
+                <property name="VisibleAP" value="0" vartype="3" />
+              </ddsxmlobj>
+            </layoutobject>
+            <connector lineroutestyle="MSDDS.Rectilinear" sourceid="8" destid="9" sourceattachpoint="6" destattachpoint="3" segmenteditmode="0" bendpointeditmode="0" bendpointvisibility="0" relatedid="0" virtual="0">
+              <point x="11971" y="27986" />
+              <point x="11971" y="25340" />
+              <point x="14060" y="25340" />
+              <point x="14060" y="22693" />
+            </connector>
+          </ddscontrol>
+        </dds>
+      </Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowFriendlyNames</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:ShowRelationshipNames</Name>
+      <Value>false</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:UseDiagramDefaultLayout</Name>
+      <Value>true</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortLeft</Name>
+      <Value>-3391</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramViewPortTop</Name>
+      <Value>11770</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingLeft</Name>
+      <Value>20</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramBoundingTop</Name>
+      <Value>0</Value>
+    </Annotation>
+    <Annotation>
+      <Name>http://schemas.microsoft.com/DataWarehouse/Designer/1.0:DiagramZoom</Name>
+      <Value>75</Value>
+    </Annotation>
+  </Annotations>
+  <LastProcessed>0001-01-01T08:00:00Z</LastProcessed>
+  <State>Unprocessed</State>
+  <Dimensions>
+    <Dimension dwd:design-time-name="993918fe-bc9f-41ff-907e-a7342d796430">
+      <ID>Fact Ventas Internet</ID>
+      <Name>Fact Ventas Internet</Name>
+      <DimensionID>Fact Ventas Internet</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="93ed39d9-50da-4198-8d9a-eb79ee633907">
+          <AttributeID>Venta Internet Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="327f5bf8-6c09-4d38-a63d-f5436ed0ee7d">
+          <AttributeID>Geografia Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="40657718-b64a-4df3-a1bd-daaee2e28663">
+          <AttributeID>Tiempo Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="361f8ffd-c162-4085-9612-0dbc00b6b113">
+          <AttributeID>Moneda Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b8d32618-55bb-46c4-b3de-e6991701617a">
+          <AttributeID>Promocion Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="fe122b98-4beb-4f8c-9c61-5b0d6cea7c2b">
+          <AttributeID>Cliente Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1065a55d-781c-4e1c-992d-9ea78a881d9a">
+          <AttributeID>Producto Key</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="e53897c7-c421-4548-8821-f1c8f1623bfa">
+      <ID>Dim Geografia</ID>
+      <Name>Dim Geografia</Name>
+      <DimensionID>Dim Geografia</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="72735512-2b15-4501-b11e-acec0c558ac5">
+          <AttributeID>Geografia Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="57a0f5a4-b3e0-43f2-9cb8-cdb1b15c4b88">
+          <AttributeID>Grupo Ventas</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2ca539c0-f048-4405-a2fc-bc5b4ea5d1ee">
+          <AttributeID>Nombre Pais</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ca3dbdec-2539-43f0-ac77-e65245fcf8f5">
+          <AttributeID>Region Ventas</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="4a2abc2c-9b8f-4876-87a3-6a5f8442a7b9">
+          <AttributeID>Nombre Estado</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="455642db-bd27-4a5b-a410-9be0780272b3">
+          <AttributeID>Ciudad</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="66c0d1bc-a5dd-4125-b3f4-2e24d0cb47c0">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="427a3f75-524c-4e4c-951d-19e502fbd01c">
+      <ID>Dim Tiempo</ID>
+      <Name>Dim Tiempo</Name>
+      <DimensionID>Dim Tiempo</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="22c7c09b-1f3f-46c7-b04e-584f29c11a79">
+          <AttributeID>Tiempo Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="e1293c12-683e-4823-a19f-8450dd714d00">
+          <AttributeID>Anno</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0c0ec6cb-7b87-441e-a88a-2df2b1d8f44f">
+          <AttributeID>Semestre</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="be19baf7-950e-4cc8-b299-145ca6d90a36">
+          <AttributeID>Trimestre</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="1c47b049-cd30-400a-a4f2-de82fdb3c72f">
+          <AttributeID>Nombre Mes</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="7cacaaf7-4015-4c2a-a51e-48a95ceb53df">
+          <AttributeID>Dia Semana</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="d1aa28df-d739-4f04-89ca-151a7f95753b">
+          <AttributeID>Fecha</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="fefd9738-a59d-44ec-8777-ffee78e5eede">
+          <AttributeID>Nombre Dia Semana</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="a7ec1cf2-d1a2-4f61-ad14-07bb62f90898">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+        <Hierarchy dwd:design-time-name="d22665eb-aa5d-494e-b6a0-e572029ecf5f">
+          <HierarchyID>Hierarchy 1</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="e279e25a-eb09-4444-844c-dcd920b3021a">
+      <ID>Dim Moneda</ID>
+      <Name>Dim Moneda</Name>
+      <DimensionID>Dim Moneda</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="6f49cdad-54bc-497a-af86-fd86a87581ce">
+          <AttributeID>Moneda Key</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="49b9a6cd-8bf4-4188-bf57-e8305524c243">
+      <ID>Dim Promocion</ID>
+      <Name>Dim Promocion</Name>
+      <DimensionID>Dim Promocion</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="206d3283-040b-4b3d-a56c-0b1a982ff67f">
+          <AttributeID>Promocion Key</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="3a8417df-6429-4209-ac75-6287745381c6">
+      <ID>Dim Cliente</ID>
+      <Name>Dim Cliente</Name>
+      <DimensionID>Dim Cliente</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="da7129d5-07d3-4e90-bb24-f41a4e6d4cd0">
+          <AttributeID>Cliente Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2ae05d19-fcba-41f0-a489-1b82105c8e92">
+          <AttributeID>Genero</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="7b46bc4b-dd2e-4fa9-a04f-c9d3b6b368db">
+          <AttributeID>Estado Civil</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="7bb8a2d2-253a-406f-aff0-44db1e64e042">
+          <AttributeID>Nivel Educativo</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="cfc8a57b-0903-4a8c-9d44-0a34be3905f3">
+          <AttributeID>Ocupacion</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b61dd198-9843-4a18-9af3-4ec0863a15f9">
+          <AttributeID>Nombre Completo</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a5e0136e-d26f-459a-9f14-bb6032871dbf">
+          <AttributeID>Vehiculos Propios</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="622cf15e-6ed5-4fc5-8722-be3f2e85ddcb">
+          <AttributeID>Propietario Vivienda</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="75776308-e62b-4d3e-a761-f7277198dcd9">
+          <AttributeID>Ingreso Anual</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="fdc80d66-dd46-412f-b853-43382ff7bd57">
+          <AttributeID>Fecha Primera Compra</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="81868f01-d546-4931-98df-f7d415853d82">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+        <Hierarchy dwd:design-time-name="98495860-6cee-4aa4-b548-9a3db85d12a7">
+          <HierarchyID>Hierarchy 1</HierarchyID>
+        </Hierarchy>
+        <Hierarchy dwd:design-time-name="b67757da-8c36-4977-a612-639fb5b57e1f">
+          <HierarchyID>Hierarchy 2</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="d02f2f47-4f9b-437a-8698-301e9e5dac02">
+      <ID>Dim Producto</ID>
+      <Name>Dim Producto</Name>
+      <DimensionID>Dim Producto</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="ac89a80d-86f1-43ed-9588-16f88f700f17">
+          <AttributeID>Producto Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2beecaf7-c8a8-4495-a792-15bf0d752eaa">
+          <AttributeID>Nombre Categoria</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="ae358e0e-e15e-4dc1-a5ae-9643ed1c594c">
+          <AttributeID>Nombre Subcategoria</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="16fd3c3c-2836-4d64-9402-410f26680629">
+          <AttributeID>Nombre Modelo</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="24eb1799-0f29-4978-8a39-9de341aa6337">
+          <AttributeID>Nombre Producto</AttributeID>
+        </Attribute>
+      </Attributes>
+      <Hierarchies>
+        <Hierarchy dwd:design-time-name="fd074019-2bab-4280-bf5b-782e6d5f7d45">
+          <HierarchyID>Hierarchy</HierarchyID>
+        </Hierarchy>
+      </Hierarchies>
+    </Dimension>
+    <Dimension dwd:design-time-name="d32870df-01bc-438e-80e7-c20563471b26">
+      <ID>Fact Ventas Resellers</ID>
+      <Name>Fact Ventas Resellers</Name>
+      <DimensionID>Fact Ventas Resellers</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="876a8b36-ab9b-43a3-bd8f-528d0e903d31">
+          <AttributeID>Venta Reseller Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="a3e2c1c9-43a2-401a-aee1-a94df45e8fb3">
+          <AttributeID>Geografia Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="b5fafa9d-e2f2-4158-b624-d9985ca7c945">
+          <AttributeID>Promocion Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="0abec6c7-fa3c-4851-a938-a3a11ae94151">
+          <AttributeID>Moneda Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="27a0a321-f7f5-4be7-981a-63d02e89d1d8">
+          <AttributeID>Reseller Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="2c40b753-79cd-47b7-b384-6634f380a7c5">
+          <AttributeID>Tiempo Key</AttributeID>
+        </Attribute>
+        <Attribute dwd:design-time-name="40e1fdcb-83a2-4b9a-bb79-645b442af934">
+          <AttributeID>Producto Key</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+    <Dimension dwd:design-time-name="bb689551-37db-4bb1-b336-2ca1abd4ae2a">
+      <ID>Dim Reseller</ID>
+      <Name>Dim Reseller</Name>
+      <DimensionID>Dim Reseller</DimensionID>
+      <Attributes>
+        <Attribute dwd:design-time-name="3fe085e8-1de0-46a2-8d96-ffcef71f5800">
+          <AttributeID>Reseller Key</AttributeID>
+        </Attribute>
+      </Attributes>
+    </Dimension>
+  </Dimensions>
+  <MeasureGroups>
+    <MeasureGroup dwd:design-time-name="bab37975-7f19-4ae8-8076-4acfd98d7a22">
+      <ID>Fact Ventas Internet</ID>
+      <Name>Fact Ventas Internet</Name>
+      <CreatedTimestamp>0001-01-01T08:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T08:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T08:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="201d7cb4-6353-4298-9389-35213eea9410">
+          <ID>Cantidad</ID>
+          <Name>Cantidad</Name>
+          <Source dwd:design-time-name="b61f82db-4fe0-4eba-8f12-35e2c36ed0fa">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="9835440b-4ff9-44df-bfa0-4f88d1e32f70">
+              <TableID>dbo_FactVentasInternet</TableID>
+              <ColumnID>Cantidad</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="96a8d898-c730-46cb-b973-efba8397e338">
+          <ID>Precio Unitario</ID>
+          <Name>Precio Unitario</Name>
+          <Source dwd:design-time-name="882eeab7-4325-4e47-8d17-186ffbd860ae">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="dcf633ab-d017-4f5b-b2ea-eb53499cf44d">
+              <TableID>dbo_FactVentasInternet</TableID>
+              <ColumnID>PrecioUnitario</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="955073c5-12e2-4a64-bc84-75bb55f006d5">
+          <ID>Monto Extendido</ID>
+          <Name>Monto Extendido</Name>
+          <Source dwd:design-time-name="828ada2b-d950-4e34-bdf6-8b4f4bc84b4a">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="006e1bc6-01ba-433b-9d34-797795987ffe">
+              <TableID>dbo_FactVentasInternet</TableID>
+              <ColumnID>MontoExtendido</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="d2a6253e-45ec-469a-a984-f16fd7c35e68">
+          <ID>Porcentaje Descuento</ID>
+          <Name>Porcentaje Descuento</Name>
+          <Source dwd:design-time-name="3263ae20-bf06-4b9b-be63-8e28e6b1aca0">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="11125da8-0d04-4e40-b2bf-18cdf42353d1">
+              <TableID>dbo_FactVentasInternet</TableID>
+              <ColumnID>PorcentajeDescuento</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="68026249-584c-4796-b42c-dba07557c0c2">
+          <ID>Monto Descuento</ID>
+          <Name>Monto Descuento</Name>
+          <Source dwd:design-time-name="c5190658-db1b-40b2-8be9-05e236ae5cca">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="57a9b673-a9c7-4e49-aeb6-940359c993ba">
+              <TableID>dbo_FactVentasInternet</TableID>
+              <ColumnID>MontoDescuento</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="369351eb-fc7e-4f60-bc67-9edf994c1da8">
+          <ID>Costo Estandar Producto</ID>
+          <Name>Costo Estandar Producto</Name>
+          <Source dwd:design-time-name="e276a3e6-54e1-4bb9-944d-50b820fb87a8">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="273bcddc-ffc8-4362-ad87-6801c2cd7457">
+              <TableID>dbo_FactVentasInternet</TableID>
+              <ColumnID>CostoEstandarProducto</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="8bdd9d45-d092-4b8a-96e0-405c717840c4">
+          <ID>Costo Total Producto</ID>
+          <Name>Costo Total Producto</Name>
+          <Source dwd:design-time-name="c3d13ee1-3eb8-468c-a144-b634e85ac72b">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="a638e56a-a6e8-4a35-bb0c-6e27ebbc41cb">
+              <TableID>dbo_FactVentasInternet</TableID>
+              <ColumnID>CostoTotalProducto</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="b9d51ffa-0bf3-477f-9b30-95df2a1874dc">
+          <ID>Monto Venta</ID>
+          <Name>Monto Venta</Name>
+          <Source dwd:design-time-name="555306d8-65ff-4a4c-b84f-a06f8b5cc196">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="1d269e8d-26f1-42b5-9229-911ac925e8c0">
+              <TableID>dbo_FactVentasInternet</TableID>
+              <ColumnID>MontoVenta</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="c93803f2-dab9-407d-bd9f-c73fbacf6336">
+          <ID>Monto Impuesto</ID>
+          <Name>Monto Impuesto</Name>
+          <Source dwd:design-time-name="e9195bf3-7343-4e8b-994e-42df6a2b931c">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="07a9210a-e6c6-44b8-9355-be057e1a31bf">
+              <TableID>dbo_FactVentasInternet</TableID>
+              <ColumnID>MontoImpuesto</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="c43e0475-8e71-423a-9741-ede4a5e19a2e">
+          <ID>Flete</ID>
+          <Name>Flete</Name>
+          <Source dwd:design-time-name="c9cbb328-d81a-48f5-ba89-a944cb640c4f">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="9074d32f-1f43-4470-81ac-70cc77525047">
+              <TableID>dbo_FactVentasInternet</TableID>
+              <ColumnID>Flete</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="7054366e-9977-4521-8bd2-20ee70168a6a">
+          <ID>Total Cantidad Orden</ID>
+          <Name>Total Cantidad Orden</Name>
+          <Source dwd:design-time-name="9bec3d5e-466b-4aab-8f8d-5e69c491cbe5">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="c606a43a-df74-4666-bf85-a4700285205d">
+              <TableID>dbo_FactVentasInternet</TableID>
+              <ColumnID>TotalCantidadOrden</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="d47a4302-0688-4f4a-954a-18c4ed0650a1">
+          <ID>Total Monto Orden</ID>
+          <Name>Total Monto Orden</Name>
+          <Source dwd:design-time-name="345facc0-a44c-4ad2-8211-42985580847d">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="608096e5-adf2-4b17-b805-14b30c4c3840">
+              <TableID>dbo_FactVentasInternet</TableID>
+              <ColumnID>TotalMontoOrden</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="6fadccfe-8b4b-48fa-85da-3ff93c5658af">
+          <ID>Total Costo Orden</ID>
+          <Name>Total Costo Orden</Name>
+          <Source dwd:design-time-name="ec5b56aa-5470-45c2-b2e2-a68121449cf7">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="f0232927-6b5e-4e51-8bba-b43c521cc641">
+              <TableID>dbo_FactVentasInternet</TableID>
+              <ColumnID>TotalCostoOrden</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="68d69a81-dd7b-42ba-838c-e2e78c74ee04">
+          <ID>Total Impuesto Orden</ID>
+          <Name>Total Impuesto Orden</Name>
+          <Source dwd:design-time-name="cf16845d-6b2e-4480-a450-af6cbba6cb7d">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="fe0ef29a-ede6-42eb-96f8-0ba3a4694969">
+              <TableID>dbo_FactVentasInternet</TableID>
+              <ColumnID>TotalImpuestoOrden</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="b6d25403-243e-4f02-a9f5-7fb4675a234f">
+          <ID>Total Flete Orden</ID>
+          <Name>Total Flete Orden</Name>
+          <Source dwd:design-time-name="5a732ce3-f389-498a-b656-af3367e48447">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="6f6f94c5-87d7-459e-be82-5fc57ac229c6">
+              <TableID>dbo_FactVentasInternet</TableID>
+              <ColumnID>TotalFleteOrden</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="f794d769-7e7a-4966-8a8f-869452f5004a">
+          <ID>Total Lineas Orden</ID>
+          <Name>Total Lineas Orden</Name>
+          <Source dwd:design-time-name="e0958966-f819-446d-b6d1-3f4c393f757c">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="eba40a9e-2b10-426c-b964-9c6b8501f597">
+              <TableID>dbo_FactVentasInternet</TableID>
+              <ColumnID>TotalLineasOrden</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="922a3fd8-798f-4049-baa4-4d6e071edbce">
+          <CubeDimensionID>Fact Ventas Internet</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="51211847-bfbb-4636-b7f5-5b224f76b43a">
+              <AttributeID>Venta Internet Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="c743a72b-c048-4328-a891-ab83d3baf110">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="c90898c0-fde5-43c1-a0c6-f80161e1a517">
+                    <TableID>dbo_FactVentasInternet</TableID>
+                    <ColumnID>VentaInternetKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="b5491d43-0671-482c-a03c-486df630633f">
+          <CubeDimensionID>Dim Geografia</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="da600935-810d-4c67-a348-893abbb01ddd">
+              <AttributeID>Geografia Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="4dd73966-58e0-4999-bc86-9de3ad616f14">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="e5cdf9d3-3e2d-4a95-8c76-23b07c57b798">
+                    <TableID>dbo_FactVentasInternet</TableID>
+                    <ColumnID>GeografiaKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="ee498e00-7e1d-4ef4-80e1-cd06d835374f">
+          <CubeDimensionID>Dim Tiempo</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="a17d6577-8e32-4234-847e-7abe34a8a03a">
+              <AttributeID>Tiempo Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="3d658096-28f3-47f8-bacd-54d55c5328f9">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="9027712c-09cb-45a3-9521-8b34d1a28fc3">
+                    <TableID>dbo_FactVentasInternet</TableID>
+                    <ColumnID>TiempoKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="54a00d16-da74-4561-9e70-3d7db0213488">
+          <CubeDimensionID>Dim Moneda</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="9fd32c0c-85a5-4a23-b498-3a555547e7d2">
+              <AttributeID>Moneda Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="e5b8e54c-5d0d-4072-8992-df53b536caa3">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="96184317-8c08-43e1-b6c3-4fe6e4342565">
+                    <TableID>dbo_FactVentasInternet</TableID>
+                    <ColumnID>MonedaKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="99208c40-d45f-4af4-9535-4319290f3c1b">
+          <CubeDimensionID>Dim Promocion</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="6eb0bc18-c0f8-4a06-8575-1e373e130b3d">
+              <AttributeID>Promocion Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="810ae337-1982-4fc6-8bc7-930a11ce0a2f">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="e657a1c8-3532-4d8f-b838-21c30a99c321">
+                    <TableID>dbo_FactVentasInternet</TableID>
+                    <ColumnID>PromocionKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="487e9a94-27e4-43e5-b9c4-be9134282dc7">
+          <CubeDimensionID>Dim Cliente</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="9bdb1d3c-f650-4226-ae3a-c194fb5cdca5">
+              <AttributeID>Cliente Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="817b78ba-24c6-4a30-91d9-d0f0bdcb0cb6">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="135ebc3a-148d-422f-ab41-3a02fc15114f">
+                    <TableID>dbo_FactVentasInternet</TableID>
+                    <ColumnID>ClienteKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="a37db7b3-e85a-4073-b7de-9448cda61bb0">
+          <CubeDimensionID>Dim Producto</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="c5d005d4-90e1-4e44-94d7-a8fd6060f1f1">
+              <AttributeID>Producto Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="6e19cc1c-4259-4f84-a45a-07a93c628162">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="3c7bd4a9-b984-462e-8760-48603aee47f3">
+                    <TableID>dbo_FactVentasInternet</TableID>
+                    <ColumnID>ProductoKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+    <MeasureGroup dwd:design-time-name="1d2b8f30-76c5-4801-a317-d81ed14a40da">
+      <ID>Fact Ventas Resellers</ID>
+      <Name>Fact Ventas Resellers</Name>
+      <CreatedTimestamp>0001-01-01T08:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T08:00:00Z</LastSchemaUpdate>
+      <LastProcessed>0001-01-01T08:00:00Z</LastProcessed>
+      <State>Unprocessed</State>
+      <Measures>
+        <Measure dwd:design-time-name="1e184318-5b5e-43de-936d-048f4db9d260">
+          <ID>Cantidad - Fact Ventas Resellers</ID>
+          <Name>Cantidad - Fact Ventas Resellers</Name>
+          <Source dwd:design-time-name="9cc61075-454c-4715-b007-289912258799">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="85708f11-9178-449c-bbdf-4fd34ade526a">
+              <TableID>dbo_FactVentasResellers</TableID>
+              <ColumnID>Cantidad</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="2a5b5ce0-4efb-4646-a5f1-c6338f800044">
+          <ID>Precio Unitario - Fact Ventas Resellers</ID>
+          <Name>Precio Unitario - Fact Ventas Resellers</Name>
+          <Source dwd:design-time-name="fd3c31b2-ede2-43e9-a9a8-151d7c07c541">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="70420175-4636-4634-871b-25510df2f934">
+              <TableID>dbo_FactVentasResellers</TableID>
+              <ColumnID>PrecioUnitario</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="165fd341-75d9-4d83-b966-8d4464ae60b0">
+          <ID>Monto Extendido - Fact Ventas Resellers</ID>
+          <Name>Monto Extendido - Fact Ventas Resellers</Name>
+          <Source dwd:design-time-name="4942691a-0589-4654-904f-18ec2754dd7c">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="54b39ec1-e59d-4c09-8968-fb14811c735e">
+              <TableID>dbo_FactVentasResellers</TableID>
+              <ColumnID>MontoExtendido</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="683a979e-6215-45e6-943c-b57562f8c14e">
+          <ID>Monto Descuento - Fact Ventas Resellers</ID>
+          <Name>Monto Descuento - Fact Ventas Resellers</Name>
+          <Source dwd:design-time-name="21fb889a-67a7-4b73-a6a5-0434ce19f519">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="3e6aa51e-c3a6-4b84-b0c1-c2bf9d057a35">
+              <TableID>dbo_FactVentasResellers</TableID>
+              <ColumnID>MontoDescuento</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="5b92304f-65ec-42c2-a3b2-ba59aebd1138">
+          <ID>Costo Estandar Producto - Fact Ventas Resellers</ID>
+          <Name>Costo Estandar Producto - Fact Ventas Resellers</Name>
+          <Source dwd:design-time-name="338e9d0c-7241-4eee-bf7b-3f0cbee700d7">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="6f1e3c95-69da-4550-8bb1-88026fab1368">
+              <TableID>dbo_FactVentasResellers</TableID>
+              <ColumnID>CostoEstandarProducto</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="76a3aac2-3e6e-403b-941c-547743f5e0f5">
+          <ID>Costo Total Producto - Fact Ventas Resellers</ID>
+          <Name>Costo Total Producto - Fact Ventas Resellers</Name>
+          <Source dwd:design-time-name="3494df6f-6553-40e8-b33c-27ca45be3d99">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="2890277b-5924-46ef-90ae-38d4624cfe9d">
+              <TableID>dbo_FactVentasResellers</TableID>
+              <ColumnID>CostoTotalProducto</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="6a421677-c225-4073-8158-4bf3698a55a5">
+          <ID>Monto Venta - Fact Ventas Resellers</ID>
+          <Name>Monto Venta - Fact Ventas Resellers</Name>
+          <Source dwd:design-time-name="829aebee-2416-4d76-9055-cf834d936357">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="2d418fc6-ce10-4abe-94e4-77db3586a856">
+              <TableID>dbo_FactVentasResellers</TableID>
+              <ColumnID>MontoVenta</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="1b0f5e12-aafe-473b-a5a4-1b47d9577a89">
+          <ID>Monto Impuesto - Fact Ventas Resellers</ID>
+          <Name>Monto Impuesto - Fact Ventas Resellers</Name>
+          <Source dwd:design-time-name="568a28f6-78d1-4fb6-aa42-e47c33ac6b25">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="dba1db69-8306-4f23-93c7-1d759e041c47">
+              <TableID>dbo_FactVentasResellers</TableID>
+              <ColumnID>MontoImpuesto</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="f6f7997e-7049-49bb-9f68-ce5aaeb7bf30">
+          <ID>Flete - Fact Ventas Resellers</ID>
+          <Name>Flete - Fact Ventas Resellers</Name>
+          <Source dwd:design-time-name="aea207eb-bb4c-4cf8-9f66-c98c3664ec6a">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="9a8c5c2a-48b0-45c4-8bdb-0045d5e8ebd2">
+              <TableID>dbo_FactVentasResellers</TableID>
+              <ColumnID>Flete</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="04bcc035-3654-4097-8765-5f8e318bb1f4">
+          <ID>Total Cantidad Orden - Fact Ventas Resellers</ID>
+          <Name>Total Cantidad Orden - Fact Ventas Resellers</Name>
+          <Source dwd:design-time-name="4a843263-d4c5-41de-bb63-3ff360e995cc">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="3e520789-d489-43ac-b947-30357492b88b">
+              <TableID>dbo_FactVentasResellers</TableID>
+              <ColumnID>TotalCantidadOrden</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="357ceedf-b32b-45c3-860b-e24038954f1a">
+          <ID>Total Monto Orden - Fact Ventas Resellers</ID>
+          <Name>Total Monto Orden - Fact Ventas Resellers</Name>
+          <Source dwd:design-time-name="d1e45082-d210-4f27-a57e-a11948b82d5f">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="93ec0fa9-9b8d-4be1-bda0-2dee5cf4cf59">
+              <TableID>dbo_FactVentasResellers</TableID>
+              <ColumnID>TotalMontoOrden</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="cd2b172f-e26d-4f73-964d-7bbb9daffe2c">
+          <ID>Total Costo Orden - Fact Ventas Resellers</ID>
+          <Name>Total Costo Orden - Fact Ventas Resellers</Name>
+          <Source dwd:design-time-name="a5d7ea59-73e0-458a-80b4-a2eb4c09c5eb">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="d8d04218-a30d-493a-9ae1-124d8109ffed">
+              <TableID>dbo_FactVentasResellers</TableID>
+              <ColumnID>TotalCostoOrden</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="33971484-79a1-4eb3-adb8-25e7ef60b92c">
+          <ID>Total Impuesto Orden - Fact Ventas Resellers</ID>
+          <Name>Total Impuesto Orden - Fact Ventas Resellers</Name>
+          <Source dwd:design-time-name="def5d3e9-72da-40d0-9292-f6c96ddb3ede">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="999c4af7-2ffe-4a38-98a6-1ddf3083b7c8">
+              <TableID>dbo_FactVentasResellers</TableID>
+              <ColumnID>TotalImpuestoOrden</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="cf7dee77-b6e9-49fa-990f-838f5bfa0f3c">
+          <ID>Total Flete Orden - Fact Ventas Resellers</ID>
+          <Name>Total Flete Orden - Fact Ventas Resellers</Name>
+          <Source dwd:design-time-name="58cdf6d5-4ef7-4eb1-816f-503e22129bec">
+            <DataType>Double</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="55d5f67e-b316-42d5-9c6c-6a737800a059">
+              <TableID>dbo_FactVentasResellers</TableID>
+              <ColumnID>TotalFleteOrden</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+        <Measure dwd:design-time-name="e53b656d-68b9-437a-a7c6-1a43a0a35208">
+          <ID>Total Lineas Orden - Fact Ventas Resellers</ID>
+          <Name>Total Lineas Orden - Fact Ventas Resellers</Name>
+          <Source dwd:design-time-name="2e80dfe6-7696-470f-9a08-346286d05824">
+            <DataType>Integer</DataType>
+            <Source xsi:type="ColumnBinding" dwd:design-time-name="60fb0633-826e-4b02-b746-c4f55d369b5c">
+              <TableID>dbo_FactVentasResellers</TableID>
+              <ColumnID>TotalLineasOrden</ColumnID>
+            </Source>
+          </Source>
+        </Measure>
+      </Measures>
+      <StorageMode>Molap</StorageMode>
+      <ProcessingMode>Regular</ProcessingMode>
+      <Dimensions>
+        <Dimension xsi:type="DegenerateMeasureGroupDimension" dwd:design-time-name="f521d59b-7056-4aa6-b9dc-310884b672e9">
+          <CubeDimensionID>Fact Ventas Resellers</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="64a1a3b4-6f14-41d1-ac6b-c89dd2cd7031">
+              <AttributeID>Venta Reseller Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="3b5f1183-0679-4a3c-af87-a984f31c81ce">
+                  <DataType>BigInt</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="8e525955-d3e8-481c-891f-4b80b479f9b3">
+                    <TableID>dbo_FactVentasResellers</TableID>
+                    <ColumnID>VentaResellerKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="ae553d27-64a7-4e4c-9e87-e31f37c1e87c">
+          <CubeDimensionID>Dim Geografia</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="b36a3875-504e-48c1-a957-e60aabada235">
+              <AttributeID>Geografia Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="9a02e5c4-e2b1-4d80-94aa-14781a878cd4">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="00ed070e-139e-41f9-92aa-d29bcf120a8c">
+                    <TableID>dbo_FactVentasResellers</TableID>
+                    <ColumnID>GeografiaKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="e6f7c582-6384-42b7-b0e6-31510b692068">
+          <CubeDimensionID>Dim Promocion</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="638e1fd1-9659-4a0d-920b-87bb8a947fd1">
+              <AttributeID>Promocion Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="20ed0ce2-a92a-48cf-ab72-6f13975f157e">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="bc4b6fa1-3a73-4ac7-8c06-1cafa4825245">
+                    <TableID>dbo_FactVentasResellers</TableID>
+                    <ColumnID>PromocionKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="eb5765a8-fc19-4932-9dd6-7079e0eb0583">
+          <CubeDimensionID>Dim Moneda</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="1ef445de-89ef-4883-951d-5122dd6c73c2">
+              <AttributeID>Moneda Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="dd1de6dc-c40e-42d3-9078-13626c79749f">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="c6959e53-c903-4bcc-9046-f7340ed937aa">
+                    <TableID>dbo_FactVentasResellers</TableID>
+                    <ColumnID>MonedaKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="f0f1f2fc-7b6f-4d29-a7a9-b53658da1bca">
+          <CubeDimensionID>Dim Reseller</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="c9ec6bfe-560a-4030-b96c-1e35e447ad13">
+              <AttributeID>Reseller Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="60d2231d-29a8-43eb-b83a-bedceeb96ee2">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="9f52b53f-8322-4620-8d10-bb5535ebd451">
+                    <TableID>dbo_FactVentasResellers</TableID>
+                    <ColumnID>ResellerKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="f15d8332-4086-4a2d-90cc-6f88a2592b28">
+          <CubeDimensionID>Dim Tiempo</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="32f203a3-bb4e-4375-bc12-9016d25e18ef">
+              <AttributeID>Tiempo Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="f7567487-41f6-4887-88e5-4c899b517c8a">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="e3d1b752-01a2-4f66-9113-3e11254a9e1d">
+                    <TableID>dbo_FactVentasResellers</TableID>
+                    <ColumnID>TiempoKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+        <Dimension xsi:type="RegularMeasureGroupDimension" dwd:design-time-name="9c8eae50-dde3-4c45-a250-b48529479db8">
+          <CubeDimensionID>Dim Producto</CubeDimensionID>
+          <Attributes>
+            <Attribute dwd:design-time-name="d45aa3e3-62a3-4cd5-b7ab-2379901dc118">
+              <AttributeID>Producto Key</AttributeID>
+              <KeyColumns>
+                <KeyColumn dwd:design-time-name="ded5a833-aee8-4f17-bd9a-1f71183ce890">
+                  <DataType>Integer</DataType>
+                  <Source xsi:type="ColumnBinding" dwd:design-time-name="97e90c28-11ce-4961-ab60-26dfdf94c227">
+                    <TableID>dbo_FactVentasResellers</TableID>
+                    <ColumnID>ProductoKey</ColumnID>
+                  </Source>
+                </KeyColumn>
+              </KeyColumns>
+              <Type>Granularity</Type>
+            </Attribute>
+          </Attributes>
+        </Dimension>
+      </Dimensions>
+      <Partitions />
+    </MeasureGroup>
+  </MeasureGroups>
+  <Source dwd:design-time-name="f4af341a-4243-44ba-8512-87434ccf97df">
+    <DataSourceViewID>DwAdventureCorp_DSV</DataSourceViewID>
+  </Source>
+  <MdxScripts>
+    <MdxScript dwd:design-time-name="0e874d04-e2f8-436d-b6f9-29739d8fd677">
+      <ID>MdxScript</ID>
+      <Name>MdxScript</Name>
+      <CreatedTimestamp>0001-01-01T00:00:00Z</CreatedTimestamp>
+      <LastSchemaUpdate>0001-01-01T00:00:00Z</LastSchemaUpdate>
+      <Commands>
+        <Command>
+          <Text>
+CREATE MEMBER CURRENTCUBE.[Measures].MeasuresMargenBrutoInternet
+ AS [Measures].[Monto Venta] - [Measures].[Costo Total Producto], 
+FORMAT_STRING = "Currency", 
+VISIBLE = 1; 
+CREATE MEMBER CURRENTCUBE.[Measures].[Calculated Member]
+ AS , 
+VISIBLE = 1  ; </Text>
+        </Command>
+      </Commands>
+    </MdxScript>
+  </MdxScripts>
+</Cube>
